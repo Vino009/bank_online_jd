@@ -9,7 +9,7 @@
                 <nav aria-label="breadcrumb">
                     <ol class="breadcrumb justify-content-center m-0">
                         <li class="breadcrumb-item">
-                            <a class="text-white text-decoration-none" href="{{ route('home') }}">@lang('TRD030')</a>
+                            <a class="text-white text-decoration-none" href="/">@lang('TRD030')</a>
                         </li>
                         <li class="breadcrumb-item active text-white-50" aria-current="page">@lang('TRD031')</li>
                     </ol>
@@ -88,7 +88,7 @@
 
         <div class="col-lg-4">
             <aside class="sticky-sidebar">
-                <div class="mb-4">  
+                <div class="mb-4">
                     <!-- <div class="nav-menu-header px-3 py-2 mb-2">Prêt en ligne</div> -->
                     <div class="list-group list-group-flush">
                         <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item active" href="{{ route('loans.conso') }}">@lang('TRD039')</a>

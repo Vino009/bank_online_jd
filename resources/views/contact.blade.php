@@ -8,14 +8,14 @@
           <!-- Breadcrumb -->
           <nav aria-label="breadcrumb">
             <ol class="pt-lg-3 pb-lg-4 pb-2 breadcrumb">
-              <li class="breadcrumb-item"><a href="index.html">Accueil</a></li>
-              <li class="breadcrumb-item active" aria-current="page">Contact</li>
+              <li class="breadcrumb-item"><a href="index.html">@lang('TRD030')</a></li>
+              <li class="breadcrumb-item active" aria-current="page">@lang('TRD037')</li>
             </ol>
           </nav>
 
           <!-- Page title -->
-          <h1 class="display-2">Contact</h1>
-          <p class="fs-lg pb-4 mb-2 mb-sm-3">Contactez-nous</p>
+          <h1 class="display-2">@lang('TRD037')</h1>
+          <p class="fs-lg pb-4 mb-2 mb-sm-3">@lang('TRD408')</p>
 
           <!-- Details cards -->
           <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4 pb-2 pb-sm-4 pb-lg-5">
@@ -24,9 +24,9 @@
             <div class="col">
               <div class="card border-0 h-100">
                 <div class="card-body">
-                  <h4 class="card-title mb-4">Address</h4>
+                  <h4 class="card-title mb-4">@lang('TRD409')</h4>
                   <p class="fs-lg fw-medium pb-3 mb-3">514 Magnolia St. Orlando, FL 32806</p>
-                  
+
                 </div>
               </div>
             </div>
@@ -35,24 +35,24 @@
             <div class="col">
               <div class="card border-0 h-100">
                 <div class="card-body">
-                  <h4 class="card-title mb-4">Téléphone </h4>
+                  <h4 class="card-title mb-4">@lang('TRD129') </h4>
                   <ul class="list-unstyled mb-0">
                     <li class="pb-1 mb-2">
                       <a class="nav-link fs-lg p-0" href="tel:+178632256033">+1&nbsp;(786)&nbsp;322&nbsp;560&nbsp;33</a>
                     </li>
-                    
+
                   </ul>
                 </div>
               </div>
             </div>
 
-           
+
 
             <!-- Email -->
             <div class="col">
               <div class="card border-0 h-100">
                 <div class="card-body">
-                  <h4 class="card-title mb-4">E-mail</h4>
+                  <h4 class="card-title mb-4">@lang('TRD128')</h4>
                   <ul class="list-unstyled mb-0">
                     <li class="pb-1 mb-2">
                       <a class="nav-link fs-lg p-0" href="mailto:office@example.com">office@example.com</a>
@@ -84,25 +84,25 @@
             <form class="mx-auto" style="max-width: 800px;">
               <div class="row g-4">
                 <div class="col-sm-6">
-                  <label class="form-label fs-base" for="name">Name</label>
+                  <label class="form-label fs-base" for="name">@lang('TRD127')</label>
                   <input class="form-control form-control-lg" type="text" placeholder="Your name" required id="name">
                 </div>
-                
+
                 <div class="col-sm-6">
-                  <label class="form-label fs-base" for="email">E-mail</label>
+                  <label class="form-label fs-base" for="email">@lang('TRD128')</label>
                   <input class="form-control form-control-lg" type="email" placeholder="Email address" required id="email">
                 </div>
                 <div class="col-sm-6">
-                  <label class="form-label fs-base" for="phone">Téléphone </label>
+                  <label class="form-label fs-base" for="phone">@lang('TRD129') </label>
                   <input class="form-control form-control-lg" type="text" placeholder="Phone number" id="phone">
                 </div>
                 <div class="col-sm-12">
-                  <label class="form-label fs-base" for="message">Message</label>
+                  <label class="form-label fs-base" for="message">@lang('TRD410')</label>
                   <textarea class="form-control form-control-lg" rows="6" placeholder="Enter your message here..." required id="message"></textarea>
                 </div>
-               
+
                 <div class="col-sm-12 text-center pt-4">
-                  <button class="btn btn-lg btn-light" type="submit">Envoyer</button>
+                  <button class="btn btn-lg btn-light" type="submit">@lang('TRD411')</button>
                 </div>
               </div>
             </form>

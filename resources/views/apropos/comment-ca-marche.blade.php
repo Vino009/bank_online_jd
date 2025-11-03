@@ -17,7 +17,7 @@
           </ol>
         </nav>
 
-        <h1 class=" pb-2 pb-sm-3 " style="color: black;">@lang('TRD036')</h1>
+        <h1 class=" display-2 pb-2 pb-sm-3 text-dark " >@lang('TRD036')</h1>
 
       </div>
     </div>
@@ -31,9 +31,9 @@
         <div class="card-body">
           <div class="d-flex align-items-center mb-3">
             <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center me-3" style="width: 44px; height: 44px;">1</div>
-            <h3 class="h5 mb-0">Enregistrement en ligne</h3>
+            <h3 class="h5 mb-0">@lang('TRD224')</h3>
           </div>
-          <p class="text-body-secondary mb-0">Complétez votre demande en quelques minutes et téléversez vos pièces justificatives.</p>
+          <p class="text-body-secondary mb-0">@lang('TRD500')</p>
         </div>
       </div>
     </div>
@@ -42,9 +42,9 @@
         <div class="card-body">
           <div class="d-flex align-items-center mb-3">
             <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center me-3" style="width: 44px; height: 44px;">2</div>
-            <h3 class="h5 mb-0">Traitement de votre demande</h3>
+            <h3 class="h5 mb-0">@lang('TRD501')</h3>
           </div>
-          <p class="text-body-secondary mb-0">Votre dossier est étudié par nos équipes. Nous revenons rapidement avec une réponse.</p>
+          <p class="text-body-secondary mb-0">@lang('TRD502')</p>
         </div>
       </div>
     </div>
@@ -53,9 +53,9 @@
         <div class="card-body">
           <div class="d-flex align-items-center mb-3">
             <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center me-3" style="width: 44px; height: 44px;">3</div>
-            <h3 class="h5 mb-0">Proposition d’échéancier</h3>
+            <h3 class="h5 mb-0">@lang('TRD503')</h3>
           </div>
-          <p class="text-body-secondary mb-0">Recevez une offre et un échéancier adapté à votre situation et à votre projet.</p>
+          <p class="text-body-secondary mb-0">@lang('TRD504')</p>
         </div>
       </div>
     </div>
@@ -64,9 +64,9 @@
         <div class="card-body">
           <div class="d-flex align-items-center mb-3">
             <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center me-3" style="width: 44px; height: 44px;">4</div>
-            <h3 class="h5 mb-0">Signature du contrat</h3>
+            <h3 class="h5 mb-0">@lang('TRD505')</h3>
           </div>
-          <p class="text-body-secondary mb-0">Signez votre contrat en ligne et débloquez les fonds conformément aux conditions établies.</p>
+          <p class="text-body-secondary mb-0">@lang('TRD506')</p>
         </div>
       </div>
     </div>
@@ -78,23 +78,23 @@
     <div class="col-lg-6">
       <div class="card border-0 shadow-sm h-100">
         <div class="card-body p-4 p-md-5">
-          <h2 class="h3 mb-3">Conditions à remplir</h2>
+          <h2 class="h3 mb-3">@lang('TRD507')</h2>
           <ul class="list-unstyled mb-0">
             <li class="d-flex align-items-start mb-2">
               <i class="ai-check-alt text-primary me-2 mt-1"></i>
-              <span>Être majeur et disposer d’une pièce d’identité en cours de validité.</span>
+              <span>@lang('TRD508')</span>
             </li>
             <li class="d-flex align-items-start mb-2">
               <i class="ai-check-alt text-primary me-2 mt-1"></i>
-              <span>Fournir un justificatif de domicile et un RIB.</span>
+              <span>@lang('TRD509')</span>
             </li>
             <li class="d-flex align-items-start mb-2">
               <i class="ai-check-alt text-primary me-2 mt-1"></i>
-              <span>Justifier de revenus réguliers.</span>
+              <span>@lang('TRD510')</span>
             </li>
             <li class="d-flex align-items-start">
               <i class="ai-check-alt text-primary me-2 mt-1"></i>
-              <span>Autres pièces ou conditions peuvent être demandées selon votre situation.</span>
+              <span>@lang('TRD511')</span>
             </li>
           </ul>
         </div>

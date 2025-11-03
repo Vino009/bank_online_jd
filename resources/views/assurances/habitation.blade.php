@@ -6,11 +6,11 @@
     <div class="container position-relative">
         <div class="d-flex justify-content-center">
             <div class="hero-content bg-primary text-white px-4 py-3 px-md-5 py-md-4 w-100 text-center" style="max-width: 600px;">
-                <h2 class="h3 mb-2 text-white">Accord de prêt et assurance</h2>
+                <h2 class="h3 mb-2 text-white">@lang('TRD046')</h2>
                 <nav aria-label="breadcrumb">
                     <ol class="breadcrumb justify-content-center m-0">
                         <li class="breadcrumb-item">
-                            <a class="text-white text-decoration-none" href="/">Accueil</a>
+                            <a class="text-white text-decoration-none" href="/">@lang('TRD030')</a>
                         </li>
                         <li class="breadcrumb-item active text-white-50" aria-current="page">@lang('TRD031')</li>
                     </ol>
@@ -24,86 +24,30 @@
 <section class="container py-5">
     <div class="row g-4 g-lg-5">
         <div class="col-lg-8">
-            <h1 class="h1 mb-4 text-dark">Prêt à la consommation</h1>
-            <img class="img-fluid mb-4 w-100" src="{{ asset('assets/img/landing/business-consulting/industries/01.jpg') }}" alt="Prêt à la consommation">
-            <p class="text-body-secondary fs-5 mb-4">Le crédit à la consommation est la catégorie de crédit accordée aux particuliers pour financer l'achat de biens et de services, de grandes dépenses en équipement (automobiles, ameublement). Obtenez jusqu'à 50.000 euros à un taux fixe dès 3% par an.</p>
-            <p class="text-body-secondary mb-0">Octroyé aux ménages afin de leur permettre de financer des achats de biens et de services.</p>
+            <h1 class="h1 mb-4 text-dark">@lang('TRD046')</h1>
+            <img class="img-fluid mb-4 w-100" src="https://www.algar.co/wp-content/uploads/2025/05/ZTg4Y2IwNWYtZmZkYi00MDg2LWFlYTgtYzRiNzc3NTBmNzQ1_edito-conseils-assurance-habitationpermettez-moi-de-construire-4.jpg" alt="Prêt à la consommation">
+            <p class="text-body-secondary fs-5 mb-4">@lang("TRD460")</p>
 
-            <div class="mt-5">
-                <h2 class="h2 mb-4 text-dark">Nos avantages</h2>
-                <div class="row g-4">
-                    <div class="col-md-6">
-                        <div class="feature-item py-2">
-                            <h3 class="h5 mb-2 text-dark">Taux compétitifs</h3>
-                            <p class="text-body-secondary mb-0">Des taux d'intérêt attractifs à partir de 3% par an.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="feature-item py-2">
-                            <h3 class="h5 mb-2 text-dark">Délais de réponse rapides</h3>
-                            <p class="text-body-secondary mb-0">Réponse sous 48h pour la plupart des demandes.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="feature-item py-2">
-                            <h3 class="h5 mb-2 text-dark">Montants flexibles</h3>
-                            <p class="text-body-secondary mb-0">De 1 000 € à 50 000 € selon vos besoins.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="feature-item py-2">
-                            <h3 class="h5 mb-2 text-dark">Sans frais cachés</h3>
-                            <p class="text-body-secondary mb-0">Transparence totale sur les coûts et conditions.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
-            <div class="mt-5">
-                <h2 class="h2 mb-4 text-dark">Comment ça marche ?</h2>
-                <div class="row g-4">
-                    <div class="col-md-4">
-                        <div class="process-step text-center p-4 h-100">
-                            <div class="step-number mb-3">1</div>
-                            <h3 class="h5 mb-2 text-dark">Simulation en ligne</h3>
-                            <p class="text-body-secondary mb-0">Estimez vos mensualités en quelques clics.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="process-step text-center p-4 h-100">
-                            <div class="step-number mb-3">2</div>
-                            <h3 class="h5 mb-2 text-dark">Dépôt de dossier</h3>
-                            <p class="text-body-secondary mb-0">Transmettez vos pièces justificatives en ligne.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="process-step text-center p-4 h-100">
-                            <div class="step-number mb-3">3</div>
-                            <h3 class="h5 mb-2 text-dark">Réception des fonds</h3>
-                            <p class="text-body-secondary mb-0">Virement sous 48h après acceptation.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </div>
 
         <div class="col-lg-4">
             <aside class="sticky-sidebar">
-               <div class="mb-4">
-                    <div class="nav-menu-header bg-dark text-white px-3 py-2 mb-2">Assurance</div>
+                <div class="mb-4">
+                    <div class="nav-menu-header bg-dark text-white px-3 py-2 mb-2">@lang('TRD032')</div>
                     <div class="list-group list-group-flush">
-                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item" href="{{ route('insurance.emprunteur') }}">Assurance emprunteur</a>
-                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item active" href="{{ route('insurance.habitation') }}">Assurance habitation</a>
-                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item" href="{{ route('insurance.animaux') }}">Assurance animaux  </a>
-                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item" href="{{ route('insurance.sante') }}">Assurance santé</a>
-                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item" href="{{ route('insurance.professionnelles') }}">Assurance professionnelle</a>
+                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item" href="{{ route('insurance.emprunteur') }}">@lang('TRD045')</a>
+                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item" href="{{ route('insurance.habitation') }}">@lang('TRD046')</a>
+                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item active" href="{{ route('insurance.animaux') }}"> @lang('TRD048') </a>
+                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item" href="{{ route('insurance.sante') }}">@lang('TRD047')</a>
+                        <a class="list-group-item px-3 py-2 list-group-item-action nav-menu-item" href="{{ route('insurance.professionnelles') }}">@lang('TRD049')</a>
                     </div>
                 </div>
 
-                <div class="cta-card card">
+                 <div class="cta-card card">
                     <div class="card-body p-4">
                         <h3 class="h4 card-title mb-3">@lang('TRD050')</h3>
-                        <p class="card-text text-body-secondary mb-4">{{ setting('SITE_NAME', config('app.name')) }} jouit d'une très bonne réputation et d'une forte expérience dans le financement en ligne.</p>
+                        <p class="card-text text-body-secondary mb-4">@lang('TRD355', ['site' => setting('SITE_NAME', config('app.name'))])</p>
                         <a class="btn btn-dark w-100 btn-sharp" href="{{ route('apply.step1', ['locale' => app()->getLocale()]) }}">@lang('TRD051')</a>
                     </div>
                 </div>
@@ -120,14 +64,14 @@
                 <div class="col-lg-5 d-flex align-items-start">
                     <i class="fas fa-envelope fs-1 text-primary me-3"></i>
                     <div>
-                        <h3 class="h5 mb-2">Newsletter</h3>
-                        <p class="mb-0 text-body-secondary">Inscrivez-vous à notre newsletter, pour ne rien manquer de notre actualité et bénéficier d'avantages exclusifs.</p>
+                        <h3 class="h5 mb-2">@lang('TRD350')</h3>
+                        <p class="mb-0 text-body-secondary">@lang('TRD351')</p>
                     </div>
                 </div>
                 <div class="col-lg-7">
                     <form class="input-group">
-                        <input type="email" class="form-control btn-sharp" placeholder="Votre adresse Email" aria-label="Email">
-                        <button class="btn btn-primary fw-semibold btn-sharp" type="button">Commencez !</button>
+                        <input type="email" class="form-control btn-sharp" placeholder="@lang('TRD352')" aria-label="Email">
+                        <button class="btn btn-primary fw-semibold btn-sharp" type="button">@lang('TRD353')</button>
                     </form>
                 </div>
             </div>
@@ -166,6 +110,7 @@
         color: #212529;
         font-weight: 600;
     }
+
     .nav-menu-item.active {
         background-color: #37715d;
         color: white;
